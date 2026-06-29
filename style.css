@@ -131,8 +131,6 @@ footer{
     color:white;
 }
 
-/* Animation */
-
 .hidden{
     opacity:0;
     transform:translateY(50px);
@@ -143,8 +141,6 @@ footer{
     opacity:1;
     transform:translateY(0);
 }
-
-/* Responsive */
 
 @media(max-width:768px){
 
